@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora, NY Village Guide</title>
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">Aurora Guide</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="is-current" href="./index.html">Home</a>
+          <a href="./places.html">Places</a>
+          <a href="./nature.html">Nature</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Finger Lakes Village Explorer</p>
+          <h1>Discover Aurora, New York one landmark at a time.</h1>
+          <p class="intro">
+            Explore a lakeside village shaped by historic homes, inns, a college
+            legacy, and one of Cayuga Lake's most memorable main streets. Click
+            a point to read a summary, then turn on live location to see where
+            you are in relation to Aurora.
+          </p>
+          <div class="hero-actions">
+            <button id="locate-button" class="primary-button" type="button">
+              Show My Location
+            </button>
+            <p id="location-status" class="status-text" aria-live="polite">
+              Location is off until you enable it.
+            </p>
+          </div>
+        </div>
+
+        <aside class="info-card" aria-labelledby="place-title">
+          <p class="card-label">Selected Place</p>
+          <h2 id="place-title">Aurora Village Overview</h2>
+          <p id="place-summary">
+            Aurora sits on the eastern shore of Cayuga Lake and is known for its
+            preserved historic streetscape, hospitality destinations, college
+            legacy, and easy access to the water. Choose a point on the map to
+            explore a place in more detail.
+          </p>
+          <dl class="place-meta">
+            <div>
+              <dt>Category</dt>
+              <dd id="place-category">Village</dd>
+            </div>
+            <div>
+              <dt>Best For</dt>
+              <dd id="place-highlight">Walking tour planning</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="places-section" aria-labelledby="places-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Key Points</p>
+          <h2 id="places-heading">Notable places around Aurora</h2>
+          <p class="section-text">
+            This quick grid acts like a village shortlist. Each card jumps the
+            map to a place and updates the detail panel above.
+          </p>
+        </div>
+        <div id="places-list" class="places-grid"></div>
+      </section>
+
+      <section class="story-strip" aria-labelledby="story-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Click Through</p>
+          <h2 id="story-heading">Choose how you want to explore Aurora</h2>
+        </div>
+        <div class="story-grid">
+          <a class="story-card" href="./places.html">
+            <p class="card-label">Village Stops</p>
+            <h3>Historic places and landmarks</h3>
+            <p>
+              Browse a fuller collection of Aurora stops with longer
+              descriptions and visit ideas.
+            </p>
+          </a>
+          <a class="story-card" href="./nature.html">
+            <p class="card-label">Lake & Land</p>
+            <h3>Environment and outdoor facts</h3>
+            <p>
+              See how Cayuga Lake, shoreline habitats, and the Finger Lakes
+              setting shape the village experience.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="map-section" aria-labelledby="map-heading">
+        <div class="map-heading">
+          <p class="eyebrow">Interactive Map</p>
+          <h2 id="map-heading">Village map and live location</h2>
+          <p class="section-text">
+            The map stays near the bottom of the page, with extra breathing room
+            below it so the page does not end abruptly.
+          </p>
+        </div>
+        <div
+          id="map"
+          class="map-frame"
+          role="application"
+          aria-label="Map of Aurora, New York"
+        ></div>
+      </section>
+
+      <section class="facts-section" aria-labelledby="facts-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Environment Facts</p>
+          <h2 id="facts-heading">The natural setting around Aurora</h2>
+          <p class="section-text">
+            These quick facts help explain why Aurora feels different from many
+            inland villages in New York.
+          </p>
+        </div>
+        <div class="facts-grid">
+          <article class="fact-card">
+            <h3>Cayuga Lake Edge</h3>
+            <p>
+              Aurora faces Cayuga Lake, the longest of the Finger Lakes, which
+              gives the village broad western views, cooling lake breezes, and a
+              strong shoreline identity.
+            </p>
+          </article>
+          <article class="fact-card">
+            <h3>Layered Habitat</h3>
+            <p>
+              The village area blends lake shore, lawns, mature trees, ravine
+              pockets, and farmland nearby, creating a transition zone between
+              built space and open landscape.
+            </p>
+          </article>
+          <article class="fact-card">
+            <h3>Seasonal Change</h3>
+            <p>
+              Aurora shifts dramatically by season, from leafy summer lakefronts
+              to colorful autumn hillsides and winter winds moving across open
+              water.
+            </p>
+          </article>
+          <article class="fact-card">
+            <h3>Recreation Access</h3>
+            <p>
+              Nearby state park shoreline, village walking routes, and water
+              access points make the area a natural base for slow outdoor
+              exploring rather than fast urban sightseeing.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
