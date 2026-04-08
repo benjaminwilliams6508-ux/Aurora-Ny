@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Place Detail</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">Aurora Guide</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./places.html">Places</a>
+          <a href="./nature.html">Nature</a>
+        </nav>
+      </header>
+
+      <section class="place-detail-hero">
+        <div class="place-detail-copy">
+          <p class="eyebrow">Place Profile</p>
+          <h1 id="detail-title" class="subpage-title">Aurora Place</h1>
+          <p id="detail-summary" class="intro">
+            Select a place from the Aurora guide to read a full description.
+          </p>
+          <dl class="place-meta">
+            <div>
+              <dt>Category</dt>
+              <dd id="detail-category">Historic Site</dd>
+            </div>
+            <div>
+              <dt>Noted For</dt>
+              <dd id="detail-highlight">Village significance</dd>
+            </div>
+          </dl>
+          <div class="card-actions detail-actions">
+            <a class="ghost-link" href="./places.html">Back to Places</a>
+            <a id="detail-map-link" class="ghost-link" href="./index.html">Return to Map</a>
+          </div>
+        </div>
+        <figure class="place-detail-figure">
+          <img id="detail-image" class="place-detail-image" src="" alt="" />
+          <figcaption id="detail-credit" class="image-credit"></figcaption>
+        </figure>
+      </section>
+
+      <section class="detail-list" aria-labelledby="essay-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Formal Description</p>
+          <h2 id="essay-heading">Interpretive overview</h2>
+        </div>
+        <div id="detail-body" class="essay-body"></div>
+      </section>
+    </main>
+
+    <script src="./places-data.js"></script>
+    <script src="./place-detail.js"></script>
+  </body>
+</html>

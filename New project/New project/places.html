@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora, NY Places</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">Aurora Guide</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a class="is-current" href="./places.html">Places</a>
+          <a href="./nature.html">Nature</a>
+        </nav>
+      </header>
+
+      <section class="subpage-hero">
+        <p class="eyebrow">Village Stops</p>
+        <h1 class="subpage-title">Aurora places worth slowing down for.</h1>
+        <p class="intro">
+          Each entry below opens to a dedicated page with a fuller, more formal
+          description. The list is designed to help visitors move from a quick
+          overview into a deeper reading of Aurora's historic and cultural
+          landscape.
+        </p>
+      </section>
+
+      <section class="detail-list" aria-labelledby="detail-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Expanded Guide</p>
+          <h2 id="detail-heading">Landmarks and key destinations</h2>
+        </div>
+        <div id="places-directory" class="detail-grid"></div>
+      </section>
+    </main>
+
+    <script src="./places-data.js"></script>
+    <script src="./places-page.js"></script>
+  </body>
+</html>
